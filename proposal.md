@@ -46,7 +46,8 @@ I believe these findings will benefit me academically, professionally, and perso
 
 ---
 
-Sources
+## Sources
+
 Nardi, B. A., & O’Day, V. (1999). Information Ecologies: Using Technology with Heart. https://direct.mit.edu/books/book/2686/information-ecologiesusing-technology-with-heart 
 
 Rheingold, H., & Weeks, A. (2012). Net Smart: How to Thrive Online. The MIT Press. http://www.jstor.org/stable/j.ctt7ztdvb 
